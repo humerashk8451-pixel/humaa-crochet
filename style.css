@@ -26,13 +26,22 @@ body {
 .humaa-logo { display: flex;
     margin-top: 5px;
     
-
 }
 
 .logo { 
     margin: 10px;
         font-size: 30px;
     letter-spacing: 2px;
+    padding: 6px;
+    border-radius: 19px;
+    transition: all 0.3s ease;
+}
+
+.logo:hover{
+    background-image: linear-gradient(to right , rgb(200, 193, 180), rgb(155, 138, 112));
+  text-underline-offset: 6px;
+  border-radius: 19px;
+
 }
 
 .nav-links {
@@ -46,7 +55,17 @@ body {
     text-decoration:none;
     color: #45382f;
     font-size: 20px;
+    padding: 6px;
+    border-radius: 6px;
+    transition: all 0.3s ease ;
 }
+
+.nav-links a:hover{
+    background-color: #91715b;
+      text-underline-offset: 6px;
+  border-radius: 6px;
+}
+
 
 /* Hero Section */
 .hero {
